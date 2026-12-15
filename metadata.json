@@ -1,0 +1,6 @@
+{
+  "name": "불암고등학교 AI·에듀테크 활용 약속",
+  "description": "불암고등학교 2027학년도 AI·에듀테크 활용 약속 디지털 여권 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

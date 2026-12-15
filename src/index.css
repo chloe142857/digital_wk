@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --desk-green: #4e7656;
+    --desk-green-dark: #3f6246;
+    --passport-navy: #273668;
+    --passport-navy-deep: #1c284f;
+    --paper-cream: #f4f1ea;
+    --paper-warm: #eae4d7;
+    --ink-black: #1c1f24;
+    --ink-muted: #5a606c;
+    --font-serif-display: "Noto Serif KR", Georgia, serif;
+    --font-sans-body: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --font-mono-meta: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans-body);
+    color: var(--ink-black);
+    background-color: var(--desk-green);
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-serif-display);
+}
+
+.font-sans-body {
+  font-family: var(--font-sans-body);
+}
+
+.font-mono-meta {
+  font-family: var(--font-mono-meta);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-pretty-ko {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+/* Cutting mat desk grid */
+.cutting-mat-bg {
+  background-color: #4f7757;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.11) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 30% 20%, rgba(255, 255, 240, 0.14), transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(18, 42, 24, 0.25), transparent 55%);
+  background-size:
+    120px 120px,
+    120px 120px,
+    24px 24px,
+    24px 24px,
+    100% 100%,
+    100% 100%;
+}
+
+/* Deep navy pebble-leather passport cover */
+.passport-leather {
+  background-color: #273668;
+  background-image:
+    radial-gradient(ellipse at 25% 15%, rgba(130, 154, 232, 0.2), transparent 52%),
+    radial-gradient(ellipse at 85% 90%, rgba(12, 18, 42, 0.45), transparent 60%),
+    repeating-radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.028) 0, rgba(255, 255, 255, 0.028) 1px, transparent 1px, transparent 4px);
+  box-shadow:
+    0 24px 50px -12px rgba(10, 22, 18, 0.55),
+    0 8px 18px -6px rgba(10, 22, 18, 0.4),
+    inset 14px 0 22px -12px rgba(10, 16, 40, 0.7),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22);
+}
+
+/* Warm archival cream paper */
+.passport-paper {
+  background-color: #f4f1ea;
+  background-image:
+    radial-gradient(rgba(28, 31, 36, 0.03) 1px, transparent 0),
+    linear-gradient(to right, rgba(0, 0, 0, 0.035) 0%, transparent 4%, transparent 96%, rgba(0, 0, 0, 0.04) 100%);
+  background-size: 18px 18px, 100% 100%;
+}
+
+/* Postage stamp perforated border effect */
+.stamp-frame {
+  position: relative;
+  background-image: radial-gradient(circle at 0 0, transparent 0);
+}
+
+/* Translucent masking tape strip */
+.washi-tape {
+  background-color: rgba(240, 217, 152, 0.68);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.18),
+    rgba(255, 255, 255, 0.18) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(1px);
+}
+
+.washi-tape-mint {
+  background-color: rgba(152, 214, 182, 0.65);
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.2),
+    rgba(255, 255, 255, 0.2) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.washi-tape-blue {
+  background-color: rgba(154, 178, 236, 0.62);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.2),
+    rgba(255, 255, 255, 0.2) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+/* 3D perspective for book page flip */
+.book-perspective {
+  perspective: 2200px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
